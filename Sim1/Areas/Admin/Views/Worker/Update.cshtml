@@ -1,0 +1,35 @@
+﻿@using RealSimulation1.ViewModels.Worker
+@model UpdateVM
+
+<div class="row" style="margin-left: 260px !important; margin-top: 80px !important; padding-right: 20px !important;">
+    <div class="col-12 grid-margin stretch-card">
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Update Worker</h4>
+
+                <form class="forms-sample" method="post" enctype="multipart/form-data">
+                    <div class="form-group mb-3">
+                        <label for="inputPhoto">Image</label>
+                        <input asp-for="Photo" class="form-control" id="inputPhoto" placeholder="Image">
+                        <span asp-validation-for="Photo" style="color:red"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label for="inputName">Name</label>
+                        <input asp-for="Name" class="form-control" id="inputName" placeholder="Name">
+                        <span asp-validation-for="Name" style="color:red"></span>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label for="inputJob">Job</label>
+                        <input asp-for="Job" class="form-control" id="inputJob" placeholder="Job">
+                        <span asp-validation-for="Job" style="color:red"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary me-2">Submit</button>
+                    <button type="button" class="btn btn-light">Cancel</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
